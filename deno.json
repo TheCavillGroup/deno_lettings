@@ -1,0 +1,27 @@
+{
+  "name": "@tangerie/lettings",
+  "version": "0.1.0",
+  "license": "MIT",
+  "publish": {
+    "include": [
+      "README.md",
+      "lettings/**/*.ts"
+    ],
+    "exclude": [
+      "examples",
+      ".env"
+    ]
+  },
+  "exports": "./lettings/mod.ts",
+  "tasks": {
+    "example": "deno run -A"
+  },
+  "imports": {
+    "@b-fuze/deno-dom": "jsr:@b-fuze/deno-dom@^0.1.56",
+    "@std/dotenv": "jsr:@std/dotenv@^0.225.8",
+    "@std/encoding": "jsr:@std/encoding@^1.0.11",
+    "@tangerie/1password": "jsr:@tangerie/1password@^1.2.1",
+    "@tangerie/utils": "jsr:@tangerie/utils@^2.13.0",
+    "fetch-cookie": "npm:fetch-cookie@^3.2.0"
+  }
+}
