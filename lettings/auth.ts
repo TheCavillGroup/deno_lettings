@@ -8,7 +8,7 @@ const APP_HOST = new URL(BASE_URL).host;
 
 export async function authenticate(creds : Credentials) : Promise<AuthState> {
     const jar = new makeFetchCookie.toughCookie.CookieJar();
-    const fetchCookie = makeFetchCookie(fetch, jar);
+    const fetchCookie = makeFetchCookie(fetch, jar) as typeof fetch;
 
     let url = new URL(BASE_URL + LOGIN_PATH);
 
