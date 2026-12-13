@@ -9,7 +9,7 @@ let opConfigured = false;
 /**
  * Credentials from a 1Password item via `@tangerie/1password`. The item needs `username`,
  * `password` and a one-time password field (label from `LETTINGS_OP_OTP_FIELD`, default
- * `one-time password`). The OTP seed is read once and codes are generated locally with
+ * `one-time-password`). The OTP seed is read once and codes are generated locally with
  * {@linkcode totp}.
  *
  * Configures 1Password from `OP_TOKEN`, `OP_NAME` and `OP_VERSION` on first use.

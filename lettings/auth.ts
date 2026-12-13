@@ -32,15 +32,16 @@ export async function authenticate(creds : Credentials) : Promise<AuthState> {
     const token = hiddenInputs(parseHtml(await res.text()))["__RequestVerificationToken"];
     if(!token) throw new Error("Login token not found");
 
-    res = await postForm(url, [
-        ["__RequestVerificationToken", token],
-        ["AgentName", creds.agentName],
-        ["UserName", creds.username],
-        ["Password", ""],
-        ["RememberMe", "true"],
-        ["RememberMe", "false"],
-        ["RCLogin", "enabled"]
-    ]);
+    // res = await postForm(url, [
+    //     ["__RequestVerificationToken", token],
+    //     ["AgentName", creds.agentName],
+    //     ["UserName", creds.username],
+    //     ["Password", ""],
+    //     ["RememberMe", "true"],
+    //     ["RememberMe", "false"],
+    //     ["RCLogin", "enabled"]
+    // ]);
+    res = await postForm(url, { __RequestVerificationToken: token, Email: creds.username });
 
     let lastStep = "";
 

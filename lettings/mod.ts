@@ -21,7 +21,7 @@
  * |---|---|
  * | `LETTINGS_AGENT_NAME` | Agency account name on the IRE login form (e.g. `MyAgencyRE`) |
  * | `OP_TOKEN`, `OP_NAME`, `OP_VERSION` | `fromOnePassword` → `@tangerie/1password` `configure()` |
- * | `LETTINGS_OP_OTP_FIELD` | 1Password OTP field label, default `one-time password` |
+ * | `LETTINGS_OP_OTP_FIELD` | 1Password OTP field label, default `one-time-password` |
  * | `LETTINGS_USERNAME`, `LETTINGS_PASSWORD`, `LETTINGS_TOTP_SECRET` | `fromEnv` |
  * | `LETTINGS_MAX_REQUESTS` | Concurrent request limit, default `5` |
  * | `TANGERIE_CACHE_DIR` | Where the cookie jar is cached (`.cache/` default) |
